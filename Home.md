@@ -24,7 +24,7 @@
 * 매칭 완료시 게시물 삭제
 
 ## Git
-![no image](https://images.app.goo.gl/fMHWVX1GHmvE6TzP9)
+![no image](https://miro.medium.com/max/700/1*9yJY7fyscWFUVRqnx0BM6A.png)
 
 * master branch : 배포되었거나 배포될 소스가 저장되는 프랜치
 * develop branch : 다음 배포를 위해서 개발을 진행하는 브랜치
