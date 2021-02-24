@@ -1,6 +1,6 @@
 ![no image](https://miro.medium.com/max/700/1*9yJY7fyscWFUVRqnx0BM6A.png)
 
-* master branch : 배포되었거나 배포될 소스가 저장되는 프랜치
+* master branch : 배포되었거나 배포될 소스가 저장되는 브랜치
 * develop branch : 다음 배포를 위해서 개발을 진행하는 브랜치
 * hotfix branch : 배포 버전에 생긴 문제로 긴급한 트러블 슈팅이 필요할 때 개발이 진행되는 브랜치
 * release branch : 내부적으로 배포할 준비가 되었다고 생각되는 소스가 저장되는 브랜치
