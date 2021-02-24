@@ -24,7 +24,7 @@
 * 매칭 완료시 게시물 삭제
 
 ## Git
-![no image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmedium.com%2Fdevsondevs%2Fgitflow-workflow-continuous-integration-continuous-delivery-7f4643abb64f&psig=AOvVaw17uNVNZvBLdl9C4N6FiMvQ&ust=1614239026086000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOj1mJCDgu8CFQAAAAAdAAAAABAO)
+![no image](https://images.app.goo.gl/fMHWVX1GHmvE6TzP9)
 
 * master branch : 배포되었거나 배포될 소스가 저장되는 프랜치
 * develop branch : 다음 배포를 위해서 개발을 진행하는 브랜치
