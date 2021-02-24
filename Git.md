@@ -5,7 +5,7 @@
 * hotfix branch : 배포 버전에 생긴 문제로 긴급한 트러블 슈팅이 필요할 때 개발이 진행되는 브랜치
 * release branch : 내부적으로 배포할 준비가 되었다고 생각되는 소스가 저장되는 브랜치
 
-### Commit message
+### Commit Message Principle
 1. 제목과 본문은 한 줄 띄어 분리하기
 2. 제목은 영문 기준 50자 이내로
 3. 제목 첫글자를 대문자로
