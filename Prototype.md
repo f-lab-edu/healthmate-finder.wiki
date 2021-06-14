@@ -1,0 +1,1 @@
+![Helparty 프로토타입](https://user-images.githubusercontent.com/25305130/117656221-0bda3e00-b1d3-11eb-8bd4-5db2c9d44879.png)   
